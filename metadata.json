@@ -1,0 +1,6 @@
+{
+  "name": "Mathematics for Quantum Computing: Interactive Study Notes (Days 1–6)",
+  "description": "Comprehensive, standalone interactive mathematical notes for Quantum Computing covering Days 1 to 6 with 3D Bloch sphere & complex phase visualizers, click-to-trace formula dependency lines, 4-layer 2-qubit worked examples, and Qiskit/PennyLane verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

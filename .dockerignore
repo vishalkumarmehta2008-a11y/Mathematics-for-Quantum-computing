@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.gitignore
+.aistudio
+.playwright-cli
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+server.js
+Dockerfile
+.dockerignore
